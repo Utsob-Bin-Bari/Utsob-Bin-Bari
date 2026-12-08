@@ -4,7 +4,7 @@
 
 Dhaka, Bangladesh (UTC+6) · Open to remote work, available for UK/EU business hours and US East Coast mornings
 
-I build cross-platform mobile apps end to end: design implementation, development, performance, testing, CI/CD with Expo EAS, and release on the App Store and Google Play. Most of my work lives in private client repositories; the apps below are public in the stores.
+I've built React Native apps since 2023, end to end: design implementation, development, performance, testing, CI/CD with Expo EAS, and release on the App Store and Google Play. Most of my work lives in private client repositories; the apps below are public in the stores.
 
 ### Apps I've shipped
 
