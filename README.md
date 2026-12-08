@@ -22,4 +22,4 @@ React Native · Expo & EAS · TypeScript · Reanimated · TanStack Query · Zust
 
 ### Find me
 
-[Portfolio](https://utsobbinbariportfolio.netlify.app) · [Projects](https://utsobbinbariportfolio.netlify.app/#projects) · [LinkedIn](https://www.linkedin.com/in/utsob-bin-bari-7106a3309/)
+[Portfolio](https://utsobbinbariportfolio.netlify.app) · [Projects](https://utsobbinbariportfolio.netlify.app/#projects) · [LinkedIn](https://www.linkedin.com/in/md-utsob-bin-bari-7106a3309/)
