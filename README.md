@@ -1,6 +1,6 @@
 # Md. Utsob Bin Bari
 
-**Software Engineer, Mobile Team @ Tulip-Tech** · React Native, Expo, TypeScript · Dhaka, Bangladesh
+**Software Engineer (React Native) @ Tulip-Tech** · React Native, Expo, TypeScript · Dhaka, Bangladesh
 
 I build cross-platform mobile apps end to end: design implementation, development, performance, CI/CD with Expo EAS, and release on the App Store and Google Play.
 
@@ -12,7 +12,7 @@ I build cross-platform mobile apps end to end: design implementation, developmen
 | Corrigan Sports | Paid live sports streaming for the US market | [App Store](https://apps.apple.com/us/app/corrigan-sports/id6758297737) |
 | Taraa | AI-first edtech with real-time video sessions and AI chat | [Google Play](https://play.google.com/store/apps/details?id=com.taraaaitechnology.taraa) |
 
-Now rebuilding **SonaliPay**, a cross-border remittance app serving 50,000+ active users.
+Now rebuilding **SonaliPay**, a cross-border remittance app with 20,000+ users in the UK, for launch across the UK and six EEA countries.
 
 ### Stack
 
