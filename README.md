@@ -16,6 +16,11 @@ I've built React Native apps since 2023, end to end: design implementation, deve
 
 Now rebuilding **SonaliPay**, a UK cross-border remittance app whose current version serves about 20,000 users, for launch across the UK and six EEA countries.
 
+### Open source
+
+- [single-flight-auth-fetch](https://github.com/Utsob-Bin-Bari/single-flight-auth-fetch): a fetch wrapper that refreshes an expired token once for every concurrent 401 and replays each request once. TypeScript, tested, CI.
+- [expo-release-crash-notes](https://github.com/Utsob-Bin-Bari/expo-release-crash-notes): how I diagnosed two release-only launch crashes after upgrading to Expo SDK 58 (R8 on Android, a Swift ABI mismatch on iOS).
+
 ### Stack
 
 React Native · Expo & EAS · TypeScript · Reanimated · TanStack Query · Zustand · Socket.io · Supabase Realtime · Vitest · Jest · React Native Testing Library · Firebase Crashlytics · GitHub Actions · C++ for problem solving
